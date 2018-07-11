@@ -1,1 +1,21 @@
-### The example shows how to capture an image using OpenCV.
+    The example program shows how to capture an image using OpenCV.
+
+
+#include <opencv2\opencv.hpp>  
+using namespace cv;
+
+int main()
+{
+	// Read image from camera 0
+	VideoCapture capture(0);
+
+	// Cyclically disply image
+	while (1)
+	{
+		Mat frame;  // Define Mat variable to store one frame of the image
+		capture >> frame;  // Capture one frame from the camera
+		imshow("Dispaly captured image", frame);  // Dispaly the captured iamge
+		waitKey(30);  // Delay for 30ms
+	}
+	return 0;
+}
