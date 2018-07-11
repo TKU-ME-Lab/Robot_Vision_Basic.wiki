@@ -1,0 +1,1 @@
+### The example shows how to capture an image using OpenCV.
