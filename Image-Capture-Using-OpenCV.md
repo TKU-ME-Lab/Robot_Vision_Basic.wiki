@@ -20,4 +20,4 @@ The example program shows how to capture an image using OpenCV.
 
 The camera used is shown as Fig.1.
 
-[LogiTech webcam](https://github.com/TKU-ME-Lab/Robot_Vision_Basic/blob/master/Figues/logitech-hd-webcam-c310.png)
+![LogiTech webcam](https://github.com/TKU-ME-Lab/Robot_Vision_Basic/blob/master/Figues/logitech-hd-webcam-c310.png)
