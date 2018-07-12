@@ -16,7 +16,7 @@ The example program shows how to capture an image using OpenCV.
 		      waitKey(30);  // Delay for 30ms
 	      }
 	      return 0;
-          }
+        }
 
 The Ligitech camera used is shown as Fig.1.
 
