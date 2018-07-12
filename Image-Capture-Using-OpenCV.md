@@ -1,4 +1,4 @@
-The example program shows how to capture an image using OpenCV.
+The example shows the procedure to capture an image using OpenCV.
 
       #include <opencv2\opencv.hpp>  
       using namespace cv;
